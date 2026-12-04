@@ -280,6 +280,12 @@ Learn to program with Rust in an easy, step-by-step manner on Unix, Linux shell,
 
 Beginning Rust starts with the basics of Rust, including how to name objects, control execution flow, and handle primitive types. You’ll see how to do arithmetic, allocate memory, use iterators, and handle input/output. Once you have mastered these core skills, you’ll work on handling errors and using the object-oriented features of Rust to build robust Rust applications in no time.
 
+### [Crafting a Scheme Interpreter in Rust](https://www.amazon.com/dp/B0HS51CVQG)
+
+<img src="https://raw.githubusercontent.com/DrK-Labo/Drk-Labo/main/images/crafting-a-scheme-interpreter-in-rust.jpg" width="120px"/>
+
+Builds a working Scheme interpreter in about 1,000 lines of Rust, from the lexer to the REPL. It is for readers who can program but are new to Rust. The code is on [GitHub](https://github.com/DrK-Labo/mini-scheme/tree/en). A [Japanese edition](https://www.amazon.co.jp/dp/B0GX2VM5W5) is also available.
+
 **Advanced Books**
 ---
 

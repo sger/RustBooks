@@ -671,6 +671,24 @@ Accelerate your Rust development with reusable libraries, and build a game devel
 
 A practical introduction to building firmware that is fast, efficient, and far safer than traditional embedded software written in C or C++.
 
+### [Hardware Sandboxes from Scratch](https://leanpub.com/hardwaresandboxesfromscratch)
+
+<img src="https://d2sofvawe08yqg.cloudfront.net/hardwaresandboxesfromscratch/s_hero2x" width="120px"/>
+
+Builds a KVM sandbox for running untrusted code, such as commands from AI agents, starting from CPU privilege levels and page tables and ending with a supervisor written in Rust. The guest runs with no kernel of its own, and each call into the sandbox takes about 2 ms. Later chapters run MicroPython, Lua and JavaScript inside it. The code is on [GitHub](https://github.com/allthingssecurity/kvm-agent-sandbox).
+
+### [eBPF from Scratch in Rust](https://leanpub.com/ebpffromscratchinrust)
+
+<img src="https://d2sofvawe08yqg.cloudfront.net/ebpffromscratchinrust/s_hero2x" width="120px"/>
+
+Writes eBPF programs in Rust from first principles: the eBPF machine itself, a small verifier, maps and hooks, tracing and profiling, XDP, LSM and sched_ext. Every output in the book comes from a real run on a real kernel. The code is on [GitHub](https://github.com/allthingssecurity/ebpf-from-scratch-in-rust).
+
+### [io_uring from Scratch in Rust](https://leanpub.com/iouringfromscratchinrust)
+
+<img src="https://d2sofvawe08yqg.cloudfront.net/iouringfromscratchinrust/s_hero2x" width="120px"/>
+
+Drives Linux io_uring from Rust, starting with the submission and completion rings set up by hand. It goes on to registered buffers, a server for 5,000 clients, a small async runtime and group commit, and ends with the security side and the cases where io_uring is not faster. The code is on [GitHub](https://github.com/allthingssecurity/iouring-from-scratch-in-rust).
+
 **Resources**
 ====
 

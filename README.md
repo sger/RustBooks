@@ -204,6 +204,12 @@ Writing a program with a simple command line interface (CLI) is a great exercise
 
 This book is structured like this: We start with a quick tutorial, after which you’ll end up with a working CLI tool. You’ll be exposed to a few of the core concepts of Rust as well as the main aspects of CLI applications. What follows are chapters that go into more detail on some of these aspects.
 
+### [Bitcoin 2050 Cookbook](https://bitcoin2050.org/cookbook/) *Free*
+
+<img src="https://bitcoin2050.org/pictures/cookbook/cover.svg" width="120px"/>
+
+Small Rust programs that each do one useful thing: compress a file, call another program over an encrypted line, sign an update, send messages. Every recipe is a whole program that one command builds and runs. More than half have nothing to do with Bitcoin. The code is on [GitHub](https://github.com/bitcoin-2050/cookbook).
+
 ### [Hands-on Rust](https://hands-on-rust.com/)
 
 <img src="https://hands-on-rust.com/hwrust-250.jpg" width="120px"/>
